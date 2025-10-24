@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+  <main class="snap-y snap-mandatory h-screen overflow-y-auto scroll-smooth">
+
+    <!-- Hero -->
+    <section class="snap-start min-h-screen bg-gradient-to-b from-blue-100 to-white flex flex-col justify-center items-center text-center">
+      <h1 class="text-5xl font-bold mb-4">Simple Studio</h1>
+      <p class="text-lg mb-8">あなたのアイデアを、シンプルで美しい形に。</p>
+
+      <div class="flex gap-4">
+        <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-full shadow-md shadow-gray-400/40 hover:shadow-lg hover:bg-blue-700 transition">
+          お問い合わせ
+        </a>
+        <a href="#about" class="px-6 py-3 rounded-full border border-gray-300 bg-white/70 hover:bg-white transition">
+          詳しく見る
+        </a>
+      </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="snap-start min-h-screen py-20 px-6 max-w-3xl mx-auto flex items-center text-center">
+      <div class="w-full">
+        <h2 class="text-3xl font-semibold mb-6">私たちについて</h2>
+        <p class="text-gray-600 leading-relaxed">
+          Simple Studioは、個人・小規模ビジネスのためのWebデザイン制作チームです。
+          「早く・安く・きれいに」をモットーに、あなたの想いを形にします。
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+<section id="services" class="snap-start min-h-screen py-20 bg-blue-200 flex items-center text-center">
+  <div class="w-full">
+    <h2 class="text-3xl font-semibold mb-10 text-gray-800">サービス内容</h2>
+    <div class="grid md:grid-cols-3 gap-8 px-6 max-w-5xl mx-auto">
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h3 class="text-xl font-bold mb-2 text-gray-800">Webデザイン</h3>
+        <p class="text-gray-600">Figmaからコーディングまで、全てお任せください。</p>
+      </div>
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h3 class="text-xl font-bold mb-2 text-gray-800">コンサルティング</h3>
+        <p class="text-gray-600">ブランド設計・マーケ戦略を一緒に考えます。</p>
+      </div>
+      <div class="bg-white shadow-md rounded-xl p-6">
+        <h3 class="text-xl font-bold mb-2 text-gray-800">運用サポート</h3>
+        <p class="text-gray-600">公開後も継続的にあなたのサイトを支えます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Contact -->
+    <section id="contact" class="snap-start min-h-screen py-20 px-6 flex items-center justify-center text-center">
+      <div>
+        <h2 class="text-3xl font-semibold mb-6">お問い合わせ</h2>
+        <p class="text-gray-600 mb-6">ご相談・お見積もりはお気軽にどうぞ。</p>
+        <a href="mailto:info@example.com" class="bg-blue-600 text-white px-8 py-3 rounded-full shadow-md shadow-gray-400/40 hover:shadow-lg hover:bg-blue-700 transition">
+          メールで連絡
+        </a>
+      </div>
+    </section>
+
+    <footer class="py-6 text-center text-gray-500 text-sm border-t">
+      © 2025 Simple Studio. All rights reserved.
+    </footer>
+
+  </main>
+</body>
+</html>
